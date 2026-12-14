@@ -1,6 +1,6 @@
 <!-- HERO BANNER PLACEHOLDER -->
 <p align="center">
-  <img src="assets/hero-banner.png" alt="Bru Lamarca - AI/ML & Software Engineer Banner" width="100%" />
+  <img src="assets/hero-banner.jpeg" alt="Bru Lamarca - AI/ML & Software Engineer Banner" width="100%" />
 </p>
 
 <!-- 
