@@ -36,7 +36,7 @@
 
 ### `01 // ABOUT_ME`
 
-I am a **Mathematical Sciences & Engineering student at IQS – Universitat Ramon Llull (La Salle)** in Barcelona, focused on **Software Engineering, Artificial Intelligence, and Autonomous Robotics**. 
+I am a **Mathematical Sciences & Engineering student at IQS / La Salle – Universitat Ramon Llull** in Barcelona, focused on **Software Engineering, Artificial Intelligence, and Autonomous Robotics**. 
 
 Whether I am deriving backpropagation from scratch in NumPy or architecting ROS2 sensor pipelines for autonomous vehicles, I thrive on solving complex engineering problems with clean, mathematical rigor.
 
