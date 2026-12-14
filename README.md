@@ -87,7 +87,7 @@ Whether I am deriving backpropagation from scratch in NumPy or architecting ROS2
 
 <!-- PROJECTS SHOWCASE BANNER PLACEHOLDER -->
 <p align="center">
-  <img src="assets/projects-showcase.png" alt="Featured Engineering Systems Preview" width="100%" />
+  <img src="assets/projects-showcase.jpeg" alt="Featured Engineering Systems Preview" width="100%" />
 </p>
 
 <!-- 
@@ -119,10 +119,6 @@ Whether I am deriving backpropagation from scratch in NumPy or architecting ROS2
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=Brulamgall&background=0B0F19&border=1E293B&stroke=1E293B&ring=8B5CF6&fire=3B82F6&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=A78BFA&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <img src="assets/divider-pulse.png" alt="Futuristic Divider" width="100%" />
 </p>
 
 <p align="center">
