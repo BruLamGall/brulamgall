@@ -1,16 +1,21 @@
-## Hi there 👋
+<h1 align="center">BRULAMGALL</h1>
 
-<!--
-**BruLamGall/brulamgall** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <code>PERSONAL PROFILE&nbsp; / &nbsp;GITHUB</code>
+  <br>
+  <strong>Curious by default. Building what’s next.</strong>
+</p>
 
-Here are some ideas to get you started:
+<p align="center">━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## `01` / About
+
+A corner of GitHub for experiments, ideas, and useful things.
+
+## `02` / Working mode
+
+<p align="center">
+  <code>EXPLORE</code> &nbsp;→&nbsp; <code>BUILD</code> &nbsp;→&nbsp; <code>REFINE</code>
+</p>
+
+<p align="center"><sub>Always evolving.</sub></p>
