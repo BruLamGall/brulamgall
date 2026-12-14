@@ -30,7 +30,9 @@
   </a>
 </p>
 
----
+<p align="center">
+  <img src="assets/divider-pulse.png" alt="Futuristic Divider" width="100%" />
+</p>
 
 ### `01 // ABOUT_ME`
 
@@ -44,7 +46,6 @@ Whether I am deriving backpropagation from scratch in NumPy or architecting ROS2
 - 🏐 **Beyond Code:** Competitive volleyball athlete (former NCAA/NAIA scholarship student-athlete at LTU) and championship-winning U14/U16 head coach — bringing team leadership, discipline, and high-pressure decision-making to every engineering team.
 - 🎯 **Status:** Open to **Software Engineering & AI/ML Engineering** opportunities.
 
----
 
 <!-- SECTION DIVIDER PLACEHOLDER -->
 <p align="center">
@@ -78,7 +79,9 @@ Whether I am deriving backpropagation from scratch in NumPy or architecting ROS2
   <img src="https://img.shields.io/badge/Git_%26_Linux-172554?style=flat-square&logo=linux&logoColor=C4B5FD" alt="Git & Linux" />
 </p>
 
----
+<p align="center">
+  <img src="assets/divider-pulse.png" alt="Futuristic Divider" width="100%" />
+</p>
 
 ### `03 // FEATURED_SYSTEMS`
 
@@ -103,7 +106,9 @@ Whether I am deriving backpropagation from scratch in NumPy or architecting ROS2
 | **Neural Network From Scratch (MNIST)** | `Python` `NumPy` `Matplotlib` | Engineered forward propagation, backpropagation, and cross-entropy loss using pure matrix calculus (zero ML frameworks), achieving **>95% accuracy**. |
 | **Evolving Neural Network *(In Progress)*** | `Python` `PyTorch` `Neuroevolution` | Researching and implementing dynamic network topologies capable of adapting weights and architecture iteratively. |
 
----
+<p align="center">
+  <img src="assets/divider-pulse.png" alt="Futuristic Divider" width="100%" />
+</p>
 
 ### `04 // TELEMETRY_&_ACTIVITY`
 
@@ -116,7 +121,9 @@ Whether I am deriving backpropagation from scratch in NumPy or architecting ROS2
   <img src="https://streak-stats.demolab.com?user=Brulamgall&background=0B0F19&border=1E293B&stroke=1E293B&ring=8B5CF6&fire=3B82F6&currStreakNum=E2E8F0&sideNums=E2E8F0&currStreakLabel=A78BFA&sideLabels=94A3B8&dates=64748B" alt="GitHub Streak" />
 </p>
 
----
+<p align="center">
+  <img src="assets/divider-pulse.png" alt="Futuristic Divider" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=Brulamgall&color=6366F1&style=flat-square&label=PROFILE+VIEWS" alt="Profile Views" />
