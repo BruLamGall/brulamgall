@@ -26,7 +26,7 @@
     <img src="https://img.shields.io/badge/Email-bru.lamarca78%40gmail.com-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="tel:+18105238565">
-    <img src="https://img.shields.io/badge/Phone-%2B1%20(810)%20523--8565-4F46E5?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
+    <img src="https://img.shields.io/badge/Phone-%2B34%20644%20448%20702-4F46E5?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone" />
   </a>
 </p>
 
